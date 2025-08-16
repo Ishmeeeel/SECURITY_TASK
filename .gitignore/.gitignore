@@ -1,0 +1,11 @@
+# Ignore all virtual environments named library_tsk in any subfolder
+**/library_box/
+
+# Python-specific ignores
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Operating system ignores
+.DS_Store
